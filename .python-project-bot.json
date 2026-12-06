@@ -1,0 +1,13 @@
+{
+  "managed_by": "python-project-developer-bot",
+  "proposal_id": "20261206-102106245805-canonical-huffman-lab",
+  "files": {
+    "README.md": "73b3d6c774c34dec5e5c1436270c537d42a6d9e8b8f2d395b038ddb87713cbbb",
+    "pyproject.toml": "23e1b0c9724c21bce111db298e43fd30357534e733f517eb8d9cff0debf2df21",
+    "src/hufflab/__init__.py": "0444400cc710dc6c65f093c2c0e86abd8137b9aeb8d50f2418f75cadb4a51dfc",
+    "src/hufflab/cli.py": "26edf25bf032f95a11acb35a4f4d103f1273ecee4ae7c9fe2dc774e27b6edee9",
+    "src/hufflab/codec.py": "ae24efd7b781b5acbeda4a86a704b39085e0b76ca947506c81b6c7ee0d08d01c",
+    "tests/__init__.py": "e61e9ef68353a9c0c0906c8c4ceb661daa7dbc1f8c19991548cf610993234e9c",
+    "tests/test_codec.py": "dab797be73d01363079bd0fa7ed6c7e377344a679feb309f246553cfd9c63a96"
+  }
+}
